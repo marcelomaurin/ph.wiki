@@ -56,6 +56,10 @@ double adjustPhBasedOnTemperature(double originalPh, double currentTemperature) 
     
     return adjustedPh;
 }
+`
+
+Função principal:
+`
 
 int main() {
     double phSample = 7.0;

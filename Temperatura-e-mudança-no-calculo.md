@@ -50,15 +50,15 @@ Lembrando que o ajuste depende do tipo de produto lido, não servindo para produ
 
 ### Função adjustPhBasedOnThemperature
 
-`double adjustPhBasedOnTemperature(double originalPh, double currentTemperature) {`
-    `// Calcula a diferença de temperatura em relação à temperatura padrão`
-    `double temperatureDifference = currentTemperature - STANDARD_TEMPERATURE;`
+`double adjustPhBasedOnTemperature(double originalPh, double currentTemperature) {
+    // Calcula a diferença de temperatura em relação à temperatura padrão
+    double temperatureDifference = currentTemperature - STANDARD_TEMPERATURE;
     
-    `// Ajusta o pH com base na diferença de temperatura`
-    `double adjustedPh = originalPh + (temperatureDifference * PH_CHANGE_PER_DEGREE);`
+    // Ajusta o pH com base na diferença de temperatura
+    double adjustedPh = originalPh + (temperatureDifference * PH_CHANGE_PER_DEGREE);
     
-    `return adjustedPh;`
-`}`
+    return adjustedPh;
+}`
 
 
 ### Função principal:

@@ -50,24 +50,39 @@ const double STANDARD_TEMPERATURE = 25.0;  // Temperatura padrão (25°C)
 
 ### Função adjustPhBasedOnThemperature
 
-double adjustPhBasedOnTemperature(double originalPh, double currentTemperature) {
+double adjustPhBasedOnTemperature(double originalPh, double currentTemperature) 
+
+{
+
     // Calcula a diferença de temperatura em relação à temperatura padrão
-    double temperatureDifference = currentTemperature - STANDARD_TEMPERATURE;    
+
+    double temperatureDifference = currentTemperature - STANDARD_TEMPERATURE;   
+ 
     // Ajusta o pH com base na diferença de temperatura
+
     double adjustedPh = originalPh + (temperatureDifference * PH_CHANGE_PER_DEGREE);    
+
     return adjustedPh;
+
 }
 
 
 ### Função principal:
 
-int main() {
+int main() 
+{
     double phSample = 7.0;
+
     double currentTemp = 30.0;  // Suponhamos que a temperatura atual seja 30°C    
-    double adjustedPh = adjustPhBasedOnTemperature(phSample, currentTemp);    
+
+    double adjustedPh = adjustPhBasedOnTemperature(phSample, currentTemp);  
+  
     printf("Original pH: %.2f\n", phSample);
-    printf("Adjusted pH: %.2f\n", adjustedPh);    
+
+    printf("Adjusted pH: %.2f\n", adjustedPh);   
+ 
     return 0;
+
 }
 
 

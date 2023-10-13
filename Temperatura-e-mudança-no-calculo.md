@@ -43,9 +43,12 @@ Lembrando que o ajuste depende do tipo de produto lido, não servindo para produ
 
 
 
+### Definições
 `// Constantes (estes são valores fictícios e devem ser determinados empiricamente ou a partir de especificações do eletrodo)`
 `const double PH_CHANGE_PER_DEGREE = 0.02;  // Supondo que o pH mude 0.02 unidades por grau Celsius`
 `const double STANDARD_TEMPERATURE = 25.0;  // Temperatura padrão (25°C)`
+
+### Função adjustPhBasedOnThemperature
 
 `double adjustPhBasedOnTemperature(double originalPh, double currentTemperature) {`
     `// Calcula a diferença de temperatura em relação à temperatura padrão`

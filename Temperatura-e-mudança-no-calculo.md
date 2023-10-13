@@ -40,7 +40,8 @@ Eis como você pode implementar uma compensação de temperatura:
 ## Ajuste de temperatura baseado em Software
 Para auxiliar no desenvolvimento do ajuste automático, foi desenvolvido um protótipo de função em C, que faz a correção do produto baseado em software.
 Lembrando que o ajuste depende do tipo de produto lido, não servindo para produtos diferentes.
-`#include <stdio.h>
+`
+#include <stdio.h>
 
 // Constantes (estes são valores fictícios e devem ser determinados empiricamente ou a partir de especificações do eletrodo)
 const double PH_CHANGE_PER_DEGREE = 0.02;  // Supondo que o pH mude 0.02 unidades por grau Celsius

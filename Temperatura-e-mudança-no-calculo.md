@@ -1,0 +1,9 @@
+A temperatura é uma variável importante na medição do pH, pois pode afetar tanto o próprio pH da solução quanto a resposta do eletrodo do sensor de pH. Aqui estão algumas das maneiras pelas quais a temperatura interfere na medição de pH:
+
+1. Alteração na concentração de íons hidrogênio: À medida que a temperatura aumenta, a constante de equilíbrio para a autoionização da água (H₂O ⇌ H⁺ + OH⁻) muda, o que significa que a concentração de íons H⁺ na água muda com a temperatura. Mesmo que a composição química de uma solução não mude, seu pH pode mudar simplesmente devido a uma alteração na temperatura.
+2. Resposta do eletrodo: A resposta de um eletrodo de pH padrão (eletrodo de vidro) é afetada pela temperatura. A equação de Nernst, que descreve o potencial de eletrodo em função da concentração de íons, possui um termo de temperatura. Isso significa que a tensão produzida pelo eletrodo (que é então traduzida em uma leitura de pH) muda com a temperatura.
+3. Viscosidade e constante dielétrica da solução: Com mudanças na temperatura, as propriedades físicas da solução, como a viscosidade e a constante dielétrica, podem mudar. Isso pode afetar a mobilidade dos íons na solução e, assim, alterar a leitura do pH.
+4. Calibração: As soluções tampão usadas para calibrar sensores de pH têm valores de pH que são válidos para uma temperatura específica. Se a solução tampão estiver a uma temperatura diferente da especificada, a leitura real do pH do tampão será diferente do valor esperado, levando a erros de calibração.
+
+
+Dado o impacto da temperatura na medição do pH, muitos sensores de pH de alta qualidade vêm com sensores de temperatura embutidos. Estes permitem que o dispositivo compense as variações de temperatura automaticamente. Para aplicações onde a precisão é crucial, é fundamental monitorar e, se possível, controlar a temperatura, ou usar compensação de temperatura ao medir o pH

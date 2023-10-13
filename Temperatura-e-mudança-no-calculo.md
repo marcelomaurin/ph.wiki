@@ -52,11 +52,9 @@ const double STANDARD_TEMPERATURE = 25.0;  // Temperatura padrão (25°C)`
 
 `double adjustPhBasedOnTemperature(double originalPh, double currentTemperature) {
     // Calcula a diferença de temperatura em relação à temperatura padrão
-    double temperatureDifference = currentTemperature - STANDARD_TEMPERATURE;
-    
+    double temperatureDifference = currentTemperature - STANDARD_TEMPERATURE;    
     // Ajusta o pH com base na diferença de temperatura
-    double adjustedPh = originalPh + (temperatureDifference * PH_CHANGE_PER_DEGREE);
-    
+    double adjustedPh = originalPh + (temperatureDifference * PH_CHANGE_PER_DEGREE);    
     return adjustedPh;
 }`
 

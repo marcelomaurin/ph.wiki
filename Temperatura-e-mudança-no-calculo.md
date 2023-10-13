@@ -28,15 +28,11 @@ O ajuste automático com base na temperatura é conhecido como "compensação de
 
 Eis como você pode implementar uma compensação de temperatura:
 
-Sensor de Temperatura Integrado: A maioria dos eletrodos de pH de alta qualidade tem um sensor de temperatura integrado. Este sensor mede a temperatura atual da solução, permitindo uma compensação em tempo real.
-
-Equação de Nernst: A relação entre o potencial do eletrodo e o pH é descrita pela equação de Nernst. Esta equação tem um termo de temperatura. Ao inserir a temperatura atual na equação, você pode obter uma leitura de pH corrigida para essa temperatura.
-
-Tabelas ou Fórmulas de Compensação: Em alguns casos, pode haver tabelas ou fórmulas específicas que descrevem como o pH de uma solução específica muda com a temperatura. Estas podem ser usadas para ajustar automaticamente a leitura do pH.
-
-Calibração em Diferentes Temperaturas: Se você conhece as temperaturas nas quais seu sistema operará, pode calibrar o sensor de pH em várias dessas temperaturas usando soluções tampão. Estas leituras podem então ser usadas para criar um perfil de compensação de temperatura.
-
-Software ou Controlador com Compensação Automática: Muitos dispositivos de medição de pH modernos, especialmente aqueles destinados a aplicações industriais ou de laboratório, têm software ou controladores embutidos que aplicam automaticamente compensação de temperatura. Tudo o que é necessário é garantir que o sensor de temperatura esteja funcionando corretamente e que qualquer calibração necessária tenha sido realizada.
+1. Sensor de Temperatura Integrado: A maioria dos eletrodos de pH de alta qualidade tem um sensor de temperatura integrado. Este sensor mede a temperatura atual da solução, permitindo uma compensação em tempo real.
+2. Equação de Nernst: A relação entre o potencial do eletrodo e o pH é descrita pela equação de Nernst. Esta equação tem um termo de temperatura. Ao inserir a temperatura atual na equação, você pode obter uma leitura de pH corrigida para essa temperatura.
+3. Tabelas ou Fórmulas de Compensação: Em alguns casos, pode haver tabelas ou fórmulas específicas que descrevem como o pH de uma solução específica muda com a temperatura. Estas podem ser usadas para ajustar automaticamente a leitura do pH.
+4. Calibração em Diferentes Temperaturas: Se você conhece as temperaturas nas quais seu sistema operará, pode calibrar o sensor de pH em várias dessas temperaturas usando soluções tampão. Estas leituras podem então ser usadas para criar um perfil de compensação de temperatura.
+5. Software ou Controlador com Compensação Automática: Muitos dispositivos de medição de pH modernos, especialmente aqueles destinados a aplicações industriais ou de laboratório, têm software ou controladores embutidos que aplicam automaticamente compensação de temperatura. Tudo o que é necessário é garantir que o sensor de temperatura esteja funcionando corretamente e que qualquer calibração necessária tenha sido realizada.
 
 É importante notar que, enquanto a compensação de temperatura pode corrigir erros devido à resposta do eletrodo variando com a temperatura, ela não pode compensar mudanças no pH real da solução devido à temperatura. Por exemplo, se a temperatura de uma solução aumentar e isso causar uma reação química que mude o pH, a compensação de temperatura não corrigirá isso, pois trata-se de uma mudança real no pH e não de uma artefato da medição.
 

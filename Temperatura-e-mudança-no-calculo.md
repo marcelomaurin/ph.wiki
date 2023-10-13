@@ -40,37 +40,36 @@ Eis como você pode implementar uma compensação de temperatura:
 ## Ajuste de temperatura baseado em Software
 Para auxiliar no desenvolvimento do ajuste automático, foi desenvolvido um protótipo de função em C, que faz a correção do produto baseado em software.
 Lembrando que o ajuste depende do tipo de produto lido, não servindo para produtos diferentes.
-`
-#include <stdio.h>
 
-// Constantes (estes são valores fictícios e devem ser determinados empiricamente ou a partir de especificações do eletrodo)
-const double PH_CHANGE_PER_DEGREE = 0.02;  // Supondo que o pH mude 0.02 unidades por grau Celsius
-const double STANDARD_TEMPERATURE = 25.0;  // Temperatura padrão (25°C)
+`#include <stdio.h>`
 
-double adjustPhBasedOnTemperature(double originalPh, double currentTemperature) {
-    // Calcula a diferença de temperatura em relação à temperatura padrão
-    double temperatureDifference = currentTemperature - STANDARD_TEMPERATURE;
-    
-    // Ajusta o pH com base na diferença de temperatura
-    double adjustedPh = originalPh + (temperatureDifference * PH_CHANGE_PER_DEGREE);
-    
-    return adjustedPh;
-}
-`
+`// Constantes (estes são valores fictícios e devem ser determinados empiricamente ou a partir de especificações do eletrodo)`
+`const double PH_CHANGE_PER_DEGREE = 0.02;  // Supondo que o pH mude 0.02 unidades por grau Celsius`
+`const double STANDARD_TEMPERATURE = 25.0;  // Temperatura padrão (25°C)`
 
-Função principal:
-`
+`double adjustPhBasedOnTemperature(double originalPh, double currentTemperature) {`
+    `// Calcula a diferença de temperatura em relação à temperatura padrão`
+    `double temperatureDifference = currentTemperature - STANDARD_TEMPERATURE;`
+    
+    `// Ajusta o pH com base na diferença de temperatura`
+    `double adjustedPh = originalPh + (temperatureDifference * PH_CHANGE_PER_DEGREE);`
+    
+    `return adjustedPh; `
+`}`
 
-int main() {
-    double phSample = 7.0;
-    double currentTemp = 30.0;  // Suponhamos que a temperatura atual seja 30°C
+
+### Função principal:
+
+`int main() {`
+    `double phSample = 7.0;`
+    `double currentTemp = 30.0;  // Suponhamos que a temperatura atual seja 30°C`
     
-    double adjustedPh = adjustPhBasedOnTemperature(phSample, currentTemp);
+    `double adjustedPh = adjustPhBasedOnTemperature(phSample, currentTemp);`
     
-    printf("Original pH: %.2f\n", phSample);
-    printf("Adjusted pH: %.2f\n", adjustedPh);
+    `printf("Original pH: %.2f\n", phSample);`
+    `printf("Adjusted pH: %.2f\n", adjustedPh);`
     
-    return 0;
-}
-`
+    `return 0;`
+`}`
+
 
